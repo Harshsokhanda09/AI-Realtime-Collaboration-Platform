@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Loom
+
+AI SaaS Real-Time Collaboration Platform
+
+A modern collaboration workspace built with Next.js and TypeScript, designed for real-time AI-enhanced video and workspace management. This project targets a production-ready SaaS platform with AWS, CloudFront, Electron, Express, and Socket.IO integration.
+
+## What is Loom?
+
+Loom is a collaborative AI SaaS platform for managing workspaces, projects, videos, users, and real-time communication. It combines:
+
+- **Next.js** for server-rendered React UI and routing
+- **TypeScript** for type-safe development
+- **AWS / CloudFront** for scalable hosting and content delivery
+- **Electron** for desktop app support
+- **Express** and **Socket.IO** for real-time collaboration and API services
+- **Prisma** for database access and schema modeling
+- **Clerk** for authentication
+
+## Key Features
+
+- User authentication and workspace management
+- Real-time collaboration and communication
+- AI-driven workflows and content interaction
+- Video preview and recording integrations
+- Responsive dashboard and workspace navigation
+- Payment and subscription support
+
+## Tech Stack
+
+- Next.js 15
+- TypeScript
+- React 18
+- Tailwind CSS
+- Prisma ORM
+- Clerk Authentication
+- Stripe / payments
+- Socket.IO / real-time sync
+- AWS + CloudFront deployment-ready
+- Electron-ready desktop experience
 
 ## Getting Started
 
-First, run the development server:
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000` in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build for production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+### Start production server
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `app/` — Next.js application routes and pages
+- `components/` — UI components and shared widgets
+- `lib/` — utilities, Prisma client, and helper functions
+- `src/actions/` — server actions for workspaces and users
+- `public/` — static assets
+- `prisma/` — database schema and migrations
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This project is suitable for deployment on AWS using CloudFront and Lambda / ECS for backend services. Desktop packaging is supported with Electron and Express for local app-based experiences.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Notes
+
+- Configure environment variables for authentication, database, and payment providers before running in production.
+- Update the Prisma schema and run migrations when changing data models.
+
+## License
+
+This repository does not include a license file by default. Add a license if you plan to share or publish this project.
